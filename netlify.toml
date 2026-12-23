@@ -1,0 +1,9 @@
+[build]
+  # copia o produtos_playinfo_*.csv mais recente para o app
+  command = "cp \"$(ls produtos_playinfo_*.csv | sort | tail -n 1)\" site/produtos.csv"
+  publish = "site"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Cache-Control = "no-cache"

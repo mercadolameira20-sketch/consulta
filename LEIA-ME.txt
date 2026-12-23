@@ -1,0 +1,19 @@
+CONSULTA DE PREÇO - como publicar e atualizar
+
+OPÇÃO A (recomendada): atualizar enviando só o CSV
+1. Crie um repositório PRIVADO no github.com e envie todo o conteúdo desta pasta.
+2. No Netlify: Add new project > Import an existing project > GitHub > escolha o repositório > Deploy.
+3. Para atualizar: no GitHub, Add file > Upload files > envie o novo produtos_playinfo_AAAAMMDD.csv > Commit.
+   O Netlify publica sozinho e usa o arquivo de data mais recente.
+
+OPÇÃO B: sem GitHub (arrastar e soltar)
+1. Arraste a pasta "site" para https://app.netlify.com/drop
+2. Para atualizar: renomeie o novo CSV para produtos.csv, substitua o que está em "site"
+   e arraste a pasta "site" inteira novamente (em Deploys do MESMO projeto).
+   O Netlify não aceita enviar um arquivo avulso: isso apagaria o resto do site.
+
+NO CELULAR
+Abra o link, permita a câmera e use "Adicionar à tela inicial".
+
+ATENÇÃO
+Quem tiver o link consegue ver o app e baixar a lista de produtos com preços.
